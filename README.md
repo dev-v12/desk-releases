@@ -14,7 +14,7 @@ DESK is installed and kept up to date by **V12 Launcher**:
 
 When a new version of DESK is out, the launcher shows it under **Updates**.
 
-DESK runs on Macs with Apple Silicon. A Windows version isn't available yet.
+DESK runs on Macs with Apple Silicon (macOS 13 or later). A Windows version isn't available yet.
 
 ## Getting started
 
